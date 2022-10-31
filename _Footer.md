@@ -1,1 +1,1 @@
-abcdef
+PanoraMAP (Pan-O-rama project) is a project with the aim of assessing/validating crowdsourced Street View Imageries, especially for the aim of Built Environment Semiotic (BES) and Urban Analyst (UA)
