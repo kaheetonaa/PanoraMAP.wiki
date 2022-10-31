@@ -1,3 +1,3 @@
 # 1. Problematic
 # 2. Research Question
-# 3. Result
+# 3. Methodology
